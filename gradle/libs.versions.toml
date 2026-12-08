@@ -47,3 +47,6 @@ template-commonMain = [
 rust-lang-commonMain = [
   "rust-lang-kotlin",
 ]
+primeorder-kotlin-basepoint-table-featureMain = [
+  "rust-lang-kotlin",
+]
